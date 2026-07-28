@@ -1,4 +1,4 @@
-# 🍎 Murugan Fruity — Online Fruit Shop
+# 🍎 ANBU Murugan Fruity — Online Fruit Shop
 
 A simple, mobile-friendly fruit ordering website built with React (via CDN, no build tools needed).
 
@@ -33,5 +33,5 @@ Just open `index.html` in any browser — no server or build step required.
 ## 📞 Contact
 
 - 📍 Kodegahali Road, Hebbal, Bengaluru
-- 📞 9843520278
-- 💬 WhatsApp: +91 98435 20278
+- 📞 9751208559
+- 💬 WhatsApp: +91 9751208559
