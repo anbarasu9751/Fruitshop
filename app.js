@@ -73,7 +73,7 @@ function App(){
   function openWhatsApp(){
     const items=cart.map(i=>`${i.emoji} ${i.name} x${i.qty} = ₹${i.price*i.qty}`).join('%0A');
     const msg=`Hello MURUGAN FRUITY!%0AI'd like to order:%0A${items}%0A%0ATotal: ₹${total}`;
-    window.open('https://wa.me/919843520278?text='+msg,'_blank');
+    window.open('https://wa.me/919751208559?text='+msg,'_blank');
   }
 
   return h('div',null,
@@ -82,9 +82,9 @@ function App(){
       h('div',{className:'header-top'},
         h('div',{className:'header-contact'},
           h('span',null,'📍 Kodegahali Road, Hebbal, Bengaluru'),
-          h('a',{href:'tel:9843520278'},'📞 9843520278')
+          h('a',{href:'tel:9751208559'},'📞 9751208559')
         ),
-        h('a',{href:'https://wa.me/919843520278',target:'_blank',style:{color:'#25d366',fontSize:11,fontWeight:600,display:'flex',alignItems:'center',gap:4}},
+        h('a',{href:'https://wa.me/919751208559',target:'_blank',style:{color:'#25d366',fontSize:11,fontWeight:600,display:'flex',alignItems:'center',gap:4}},
           '💬 WhatsApp Us'
         )
       ),
@@ -92,7 +92,7 @@ function App(){
         h('div',{className:'logo-area'},
           h('div',{className:'logo-icon'},'🍎'),
           h('div',{className:'logo-text'},
-            h('h1',null,'MURUGAN FRUITY'),
+            h('h1',null,'ANBU MURUGAN FRUITY'),
             h('p',null,'Fresh Fruits Daily 🌿')
           )
         ),
@@ -116,7 +116,7 @@ function App(){
         h('button',{className:'hero-btn main',onClick:()=>document.getElementById('fruits-section').scrollIntoView({behavior:'smooth'})},
           '🛍 Shop Now'
         ),
-        h('a',{href:'https://wa.me/919843520278',target:'_blank',className:'hero-btn wa'},
+        h('a',{href:'https://wa.me/919751208559',target:'_blank',className:'hero-btn wa'},
           '💬 WhatsApp Order'
         )
       )
@@ -181,7 +181,7 @@ function App(){
           ),
           h('div',{className:'detail-actions'},
             h('button',{className:'detail-add-btn',onClick:()=>{addToCart(selectedFruit);setPage('home')}},'🛒 Add to Cart'),
-            h('a',{href:'https://wa.me/919843520278?text=I want to order '+selectedFruit.name,target:'_blank',style:{display:'flex',alignItems:'center',gap:6,background:'#25d366',color:'#fff',border:'none',borderRadius:12,padding:'12px 16px',fontSize:13,fontWeight:700,cursor:'pointer',textDecoration:'none'}},'💬 WhatsApp')
+            h('a',{href:'https://wa.me/919751208559?text=I want to order '+selectedFruit.name,target:'_blank',style:{display:'flex',alignItems:'center',gap:6,background:'#25d366',color:'#fff',border:'none',borderRadius:12,padding:'12px 16px',fontSize:13,fontWeight:700,cursor:'pointer',textDecoration:'none'}},'💬 WhatsApp')
           )
         )
       )
@@ -235,10 +235,10 @@ function App(){
           h('div',{className:'order-title'},'Order Placed Successfully!'),
           h('div',{style:{fontSize:13,color:'var(--text2)',marginBottom:8}},'Thank you for shopping with us!'),
           h('div',{className:'order-id'},'Order ID: '+orderId),
-          h('div',{style:{fontSize:12,color:'var(--text3)',marginBottom:20,lineHeight:1.7}},'We will contact you at 9843520278 to confirm delivery. Expected delivery: 30–60 mins'),
+          h('div',{style:{fontSize:12,color:'var(--text3)',marginBottom:20,lineHeight:1.7}},'We will contact you at 9751208559 to confirm delivery. Expected delivery: 30–60 mins'),
           h('div',{style:{display:'flex',gap:8,justifyContent:'center',flexWrap:'wrap'}},
             h('button',{style:{background:'var(--green)',color:'#fff',border:'none',borderRadius:10,padding:'10px 18px',fontSize:13,fontWeight:700,cursor:'pointer'},onClick:()=>{setShowOrder(false)}},'Continue Shopping'),
-            h('a',{href:'https://wa.me/919843520278?text=My Order ID is '+orderId,target:'_blank',style:{background:'#25d366',color:'#fff',border:'none',borderRadius:10,padding:'10px 18px',fontSize:13,fontWeight:700,cursor:'pointer',textDecoration:'none',display:'flex',alignItems:'center',gap:4}},'💬 Track on WhatsApp')
+            h('a',{href:'https://wa.me/919751208559?text=My Order ID is '+orderId,target:'_blank',style:{background:'#25d366',color:'#fff',border:'none',borderRadius:10,padding:'10px 18px',fontSize:13,fontWeight:700,cursor:'pointer',textDecoration:'none',display:'flex',alignItems:'center',gap:4}},'💬 Track on WhatsApp')
           )
         )
       )
@@ -246,10 +246,10 @@ function App(){
 
     // Footer
     h('div',{className:'footer'},
-      h('h3',null,'🍎 MURUGAN FRUITY'),
+      h('h3',null,'🍎 ANBU MURUGAN FRUITY'),
       h('p',null,'📍 Kodegahali Road, Hebbal, Bengaluru'),
-      h('p',null,'📞 ',h('a',{href:'tel:9843520278'},'9843520278')),
-      h('p',{style:{marginTop:8}},h('a',{href:'https://wa.me/919843520278',target:'_blank'},'💬 WhatsApp: +91 98435 20278')),
+      h('p',null,'📞 ',h('a',{href:'tel:9751208559'},'9751208559')),
+      h('p',{style:{marginTop:8}},h('a',{href:'https://wa.me/919751208559',target:'_blank'},'💬 WhatsApp: +91 9751208559')),
       h('p',{style:{marginTop:10,fontSize:11,opacity:.6}},'© 2025 Murugan Fruity. Fresh fruits daily 🌿')
     ),
 
@@ -275,7 +275,7 @@ function AuthModal({mode,onToggle,onSuccess}){
       h('div',{className:'modal-header'},
         h('div',{style:{fontSize:30,marginBottom:6}},'🍎'),
         h('h3',null,mode==='login'?'Welcome Back!':'Create Account'),
-        h('p',null,mode==='login'?'Sign in to order fresh fruits':'Join Murugan Fruity today')
+        h('p',null,mode==='login'?'Sign in to order fresh fruits':'Join ANBU Murugan Fruity today')
       ),
       h('div',{className:'modal-body'},
         mode==='register'&&h('div',{className:'form-group'},
